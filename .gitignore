@@ -1,0 +1,49 @@
+# Model weights / checkpoints (huge, license-sensitive)
+*.gguf
+*.safetensors
+*.bin
+*.ggml
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+models/
+output/
+
+# Datasets — keep raw + curated outside the repo, ship only schemas + samples
+data/raw/
+data/processed/
+data/cache/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.python-version
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Editor / OS
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+**/.DS_Store
+
+# Training runs (wandb, tensorboard, etc.)
+wandb/
+runs/
+logs/
+*.log
+
+# Coverage / pytest
+.coverage
+htmlcov/
+.pytest_cache/
