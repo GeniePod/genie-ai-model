@@ -1,0 +1,9 @@
+genie-ai-model
+Copyright 2026 GeniePod contributors
+
+This product includes software developed by the GeniePod contributors
+(https://github.com/GeniePod).
+
+Released fine-tuned model weights remain subject to the upstream base
+model's original license (Qwen, Phi, Gemma, etc. each carry their own
+terms). Refer to each released artifact's accompanying license file.

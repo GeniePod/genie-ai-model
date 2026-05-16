@@ -111,6 +111,12 @@ speaking" is dominated by TTFT on Orin Nano.
 
 ## License
 
-TBD — likely Apache-2.0 for any training code we write here, plus the
-base model's original license for any released weights (Qwen, Phi, etc.
-each have their own).
+**Code in this repo: [Apache-2.0](LICENSE).** Patent-grant clause matters
+for ML/research code, hence Apache over MIT (sibling `genie-ai-runtime`
+is MIT — different rationale, infrastructure rather than research).
+
+**Released model weights:** subject to the upstream base model's
+license. Qwen, Phi, Gemma each carry their own terms; any GGUF we
+publish ships with a copy of the relevant upstream license alongside
+this Apache-2.0 license covering the training and packaging code. See
+[`NOTICE`](NOTICE).
